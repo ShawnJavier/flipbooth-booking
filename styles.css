@@ -1,0 +1,29 @@
+body.fb-page{margin:0;background:#f8f5f0}
+#fb-booking{--brown:#4f2b1d;--line:#e2d8cc;max-width:44rem;margin:auto;padding:2rem 1rem 4rem;color:#3b2a22;font:400 1rem/1.6 "DM Sans",system-ui,sans-serif}
+#fb-booking *{box-sizing:border-box}
+#fb-booking [hidden]{display:none!important}
+#fb-booking h1,#fb-booking h2{font-family:"Cormorant Garamond",Georgia,serif;color:var(--brown);font-weight:600;line-height:1.15;margin:.8rem 0}
+#fb-booking h1{font-size:clamp(2.4rem,8vw,3.4rem)}
+#fb-booking h2{font-size:1.9rem}
+#fb-booking a{color:var(--brown)}
+#fb-booking #progress{display:flex;gap:4px;list-style:none;padding:6px;background:var(--brown);border-radius:6px}
+#fb-booking #progress li{flex:1;background:#7a5a4b;color:#fff;text-align:center;padding:.5rem 0;border-radius:2px;font-size:.85rem}
+#fb-booking #progress li.on{background:#fff;color:var(--brown);font-weight:700}
+#fb-booking #progress li.past{background:#e9ddcd;color:var(--brown)}
+#fb-booking section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(1.1rem,4vw,2.2rem);box-shadow:0 8px 24px #4f2b1d0d}
+#fb-booking fieldset{border:0;padding:0;margin:1.6rem 0;min-width:0}
+#fb-booking legend,#fb-booking .label{display:block;font-weight:500;padding:0;margin-bottom:.4rem}
+#fb-booking .hint,#fb-booking .note{font-size:.92rem;color:#75625a;white-space:pre-line}
+#fb-booking .note{background:#f8f5f0;border-radius:8px;padding:1rem;margin:1.4rem 0}
+#fb-booking .req{color:#a3341f}
+#fb-booking input:not([type=radio],[type=checkbox]),#fb-booking select,#fb-booking textarea{width:100%;padding:.75rem;border:1px solid #bfae9f;border-radius:8px;font:inherit;background:#fff;color:inherit}
+#fb-booking .opt{display:flex;gap:.7rem;align-items:flex-start;padding:.65rem .8rem;border:1px solid var(--line);border-radius:8px;margin:.4rem 0;cursor:pointer}
+#fb-booking .opt:has(:checked){border-color:var(--brown);background:#f6efe6}
+#fb-booking .opt input{accent-color:var(--brown);margin-top:.35rem}
+#fb-booking :focus-visible{outline:3px solid #b08968;outline-offset:2px}
+#fb-booking .err{color:#a3341f;font-size:.92rem;margin:.3rem 0}
+#fb-booking nav{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem}
+#fb-booking button{font:500 1rem "DM Sans",sans-serif;padding:.85rem 1.8rem;border-radius:999px;border:1px solid var(--brown);background:var(--brown);color:#fff;cursor:pointer}
+#fb-booking button.back{background:none;color:var(--brown)}
+#fb-booking button:disabled{opacity:.6;cursor:wait}
+#fb-booking .hp{position:absolute;left:-9999px}
